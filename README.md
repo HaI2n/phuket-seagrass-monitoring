@@ -15,7 +15,7 @@ A web app I co-developed with a teammate to support seagrass monitoring in Phuke
 I worked with my teammate across data collection, model troubleshooting, and web development.
 
 - Collected seagrass data for training the image analysis model.
-- Investigated and helped resolve issues with the model used to analyze survey photos.
+- Supported the [backend photo analysis workflow](#backend-architecture) by investigating and helping resolve issues with the model used to analyze survey photos. The workflow runs through a Python worker on GitHub Actions and stores analysis results in Supabase.
 - Co-developed the web application for the seagrass monitoring project.
 
 ## Backend Architecture
