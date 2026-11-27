@@ -9,3 +9,11 @@ A web app I co-developed with a teammate to support seagrass monitoring in Phuke
 - The onboarding screens explain how public photo submissions support seagrass monitoring.
 - The app opens in Thai and offers an English language option.
 - You can view the onboarding without an account. Sign-in is required to continue to the submission workflow.
+
+## My Contribution
+
+I worked with my teammate across data collection, model troubleshooting, and web development.
+
+- Collected seagrass data for training the image analysis model.
+- Investigated and helped resolve issues with the model used to analyze survey photos.
+- Co-developed the web application for the seagrass monitoring project.
